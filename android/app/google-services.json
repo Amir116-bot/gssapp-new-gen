@@ -1,0 +1,39 @@
+{
+  "project_info": {
+    "project_number": "360074328477",
+    "project_id": "gss-app-414ba",
+    "storage_bucket": "gss-app-414ba.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:360074328477:android:2dbd3489d69f176268d774",
+        "android_client_info": {
+          "package_name": "com.example.gssapp"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "360074328477-mmcce2kpv748d9tp8bqt6svj8el3a258.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyA42BlR9TICtOuehvjhlU8pIhMT4P-3B7k"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "360074328477-mmcce2kpv748d9tp8bqt6svj8el3a258.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
